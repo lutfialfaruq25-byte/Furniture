@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NOMA — Furniture & Home Decor</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ════════ NAVBAR ════════ -->
+<nav class="navbar navbar-expand-lg" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#">NOMA</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <i class="bi bi-list fs-4" style="color:var(--wood)"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="#categories">Kategori</a></li>
+        <li class="nav-item"><a class="nav-link" href="#products">Produk</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about-brand">Tentang</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials">Ulasan</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-1">
+        <button class="nav-icon-btn" title="Cari"><i class="bi bi-search"></i></button>
+        <button class="nav-icon-btn" title="Wishlist"><i class="bi bi-heart"></i></button>
+        <button class="nav-icon-btn" id="cartBtn"><i class="bi bi-bag"></i><span class="cart-badge" id="cartCount">0</span></button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ════════ 1. HERO — Brand Name + Slogan + CTA ════════ -->
+<section class="hero" id="home">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <div class="container">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-6 fade-in">
+
+        <!-- Brand Lockup -->
+        <span class="hero-brand-name">NOMA</span>
+        <div class="hero-brand-divider">
+          <span class="hero-brand-rule"></span>
+          <span class="hero-brand-tagline">Furniture &amp; Home Decor</span>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="hero-headline">Rumah yang <em>Nyaman</em><br>Dimulai dari Sini</h1>
+
+        <!-- Slogan -->
+        <p class="hero-slogan">"Tempat di mana setiap sudut bercerita tentang kehangatan dan keindahan."</p>
+
+        <!-- Desc -->
+        <p class="hero-desc">Furnitur &amp; dekorasi dari material kayu solid dan rotan alami — dirancang untuk menghadirkan kedamaian di setiap ruangan Anda.</p>
+
+        <!-- ★ CTA Buttons ★ -->
+        <div class="hero-cta">
+          <a href="#products" class="btn-primary-cta"><i class="bi bi-bag-heart"></i> Beli Sekarang</a>
+          <a href="#categories" class="btn-secondary-cta"><i class="bi bi-grid-3x3-gap"></i> Cek Koleksi</a>
+        </div>
+
+        <!-- Trust -->
+        <div class="hero-trust">
+          <span class="trust-chip"><i class="bi bi-check-circle-fill"></i> Gratis Ongkir</span>
+          <span class="trust-chip"><i class="bi bi-check-circle-fill"></i> Garansi 2 Tahun</span>
+          <span class="trust-chip"><i class="bi bi-check-circle-fill"></i> Cicilan 0%</span>
+        </div>
+      </div>
+
+      <div class="col-lg-6 fade-in" style="transition-delay:.22s">
+        <div class="hero-visual">
+          <div class="hero-card">
+            <svg viewBox="0 0 420 530" xmlns="http://www.w3.org/2000/svg">
+              <rect x="0" y="420" width="420" height="110" fill="#D9C4B0"/>
+              <ellipse cx="210" cy="435" rx="165" ry="20" fill="#C4A882" opacity=".55"/>
+              <rect x="60" y="298" width="300" height="122" rx="18" fill="#EDD9C8"/>
+              <rect x="72" y="329" width="126" height="79" rx="11" fill="#E8CFBB"/>
+              <rect x="222" y="329" width="126" height="79" rx="11" fill="#E8CFBB"/>
+              <rect x="60" y="265" width="300" height="47" rx="11" fill="#DBBFA3"/>
+              <rect x="38" y="292" width="38" height="113" rx="12" fill="#DBBFA3"/>
+              <rect x="344" y="292" width="38" height="113" rx="12" fill="#DBBFA3"/>
+              <rect x="80" y="412" width="14" height="20" rx="3" fill="#B08968"/>
+              <rect x="160" y="412" width="14" height="20" rx="3" fill="#B08968"/>
+              <rect x="246" y="412" width="14" height="20" rx="3" fill="#B08968"/>
+              <rect x="326" y="412" width="14" height="20" rx="3" fill="#B08968"/>
+              <rect x="82" y="272" width="68" height="58" rx="14" fill="#A8B99C"/>
+              <rect x="270" y="272" width="68" height="58" rx="14" fill="#C9BBA8"/>
+              <rect x="130" y="392" width="160" height="13" rx="5" fill="#B08968"/>
+              <rect x="145" y="403" width="9" height="22" rx="3" fill="#8E6B4E"/>
+              <rect x="266" y="403" width="9" height="22" rx="3" fill="#8E6B4E"/>
+              <ellipse cx="210" cy="390" rx="15" ry="7" fill="#A8B99C"/>
+              <rect x="200" y="356" width="20" height="36" rx="10" fill="#8BA580"/>
+              <line x1="210" y1="356" x2="210" y2="325" stroke="#6B8F65" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="210" cy="318" r="11" fill="#8BA580"/>
+              <circle cx="201" cy="325" r="7" fill="#6B8F65"/>
+              <circle cx="219" cy="325" r="7" fill="#6B8F65"/>
+              <rect x="314" y="195" width="9" height="133" rx="4" fill="#C4A882"/>
+              <rect x="288" y="175" width="62" height="11" rx="3" fill="#B08968"/>
+              <polygon points="294,186 323,240 294,240" fill="#F7E9D8" opacity=".85"/>
+              <polygon points="294,186 323,240 323,186" fill="#EDD9C8" opacity=".85"/>
+              <rect x="98" y="116" width="102" height="72" rx="5" fill="#EDD9C8" stroke="#C4A882" stroke-width="2"/>
+              <ellipse cx="149" cy="152" rx="32" ry="23" fill="#A8B99C" opacity=".65"/>
+              <rect x="48" y="336" width="24" height="32" rx="5" fill="#B08968"/>
+              <ellipse cx="60" cy="336" rx="31" ry="21" fill="#6B8F65"/>
+              <ellipse cx="40" cy="326" rx="19" ry="15" fill="#8BA580"/>
+              <ellipse cx="80" cy="324" rx="17" ry="13" fill="#6B8F65"/>
+              <ellipse cx="60" cy="317" rx="15" ry="11" fill="#A8B99C"/>
+            </svg>
+          </div>
+          <div class="float-tag tl"><strong>4.9 ★</strong><span style="color:var(--text-lt);font-size:.75rem">12.000+ ulasan</span></div>
+          <div class="float-tag br"><strong>500+</strong><span style="color:var(--text-lt);font-size:.75rem">Produk pilihan</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-bar">
+  <div class="marquee-inner">
+    <span>Gratis Ongkir se-Indonesia</span><span class="m-dot">◆</span>
+    <span>Garansi 2 Tahun</span><span class="m-dot">◆</span>
+    <span>Material Ramah Lingkungan</span><span class="m-dot">◆</span>
+    <span>Cicilan 0%</span><span class="m-dot">◆</span>
+    <span>Konsultasi Desain Gratis</span><span class="m-dot">◆</span>
+    <span>Pengiriman Aman &amp; Terpercaya</span><span class="m-dot">◆</span>
+    <span>Gratis Ongkir se-Indonesia</span><span class="m-dot">◆</span>
+    <span>Garansi 2 Tahun</span><span class="m-dot">◆</span>
+    <span>Material Ramah Lingkungan</span><span class="m-dot">◆</span>
+    <span>Cicilan 0%</span><span class="m-dot">◆</span>
+    <span>Konsultasi Desain Gratis</span><span class="m-dot">◆</span>
+    <span>Pengiriman Aman &amp; Terpercaya</span><span class="m-dot">◆</span>
+  </div>
+</div>
+
+<!-- ════════ 2. ABOUT THE BRAND ════════ -->
+<section class="about-section" id="about-brand">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+
+      <div class="col-lg-5 fade-in">
+        <div class="about-img-col">
+          <div class="about-main-img">
+            <svg viewBox="0 0 400 480" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+              <rect width="400" height="480" fill="#EDD9C8"/>
+              <rect width="400" height="290" fill="#F2E4D5"/>
+              <rect y="290" width="400" height="190" fill="#D9C4B0"/>
+              <line x1="0" y1="315" x2="400" y2="315" stroke="#C4A882" stroke-width="1" opacity=".3"/>
+              <line x1="0" y1="345" x2="400" y2="345" stroke="#C4A882" stroke-width="1" opacity=".3"/>
+              <line x1="0" y1="380" x2="400" y2="380" stroke="#C4A882" stroke-width="1" opacity=".3"/>
+              <line x1="0" y1="415" x2="400" y2="415" stroke="#C4A882" stroke-width="1" opacity=".3"/>
+              <line x1="80" y1="290" x2="80" y2="480" stroke="#C4A882" stroke-width="1" opacity=".3"/>
+              <line x1="200" y1="290" x2="200" y2="480" stroke="#C4A882" stroke-width="1" opacity=".3"/>
+              <line x1="320" y1="290" x2="320" y2="480" stroke="#C4A882" stroke-width="1" opacity=".3"/>
+              <rect x="50" y="105" width="300" height="12" rx="3" fill="#B08968"/>
+              <rect x="70" y="117" width="8" height="38" rx="2" fill="#967554"/>
+              <rect x="322" y="117" width="8" height="38" rx="2" fill="#967554"/>
+              <rect x="88" y="72" width="14" height="35" rx="2" fill="#A8B99C"/>
+              <rect x="104" y="76" width="12" height="31" rx="2" fill="#8BA580"/>
+              <rect x="118" y="70" width="10" height="37" rx="2" fill="#D4DFCE"/>
+              <rect x="130" y="78" width="13" height="29" rx="2" fill="#B08968"/>
+              <ellipse cx="230" cy="107" rx="18" ry="7" fill="#C4A882"/>
+              <path d="M215,107 Q212,82 220,75 Q230,71 240,75 Q248,82 245,107Z" fill="#B08968"/>
+              <line x1="230" y1="75" x2="230" y2="52" stroke="#6B8F65" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="230" cy="47" r="9" fill="#8BA580"/>
+              <circle cx="222" cy="54" r="6" fill="#6B8F65"/>
+              <circle cx="238" cy="54" r="6" fill="#6B8F65"/>
+              <rect x="278" y="62" width="75" height="55" rx="3" fill="#EDD9C8" stroke="#C4A882" stroke-width="2"/>
+              <rect x="288" y="70" width="55" height="40" rx="2" fill="#D4DFCE"/>
+              <ellipse cx="315" cy="90" rx="18" ry="14" fill="#A8B99C" opacity=".7"/>
+              <rect x="60" y="252" width="130" height="70" rx="12" fill="#DBBFA3"/>
+              <rect x="70" y="266" width="110" height="50" rx="8" fill="#E8CFBB"/>
+              <rect x="60" y="234" width="130" height="30" rx="8" fill="#DBBFA3"/>
+              <rect x="45" y="248" width="24" height="72" rx="8" fill="#DBBFA3"/>
+              <rect x="181" y="248" width="24" height="72" rx="8" fill="#DBBFA3"/>
+              <rect x="62" y="316" width="10" height="18" rx="3" fill="#B08968"/>
+              <rect x="178" y="316" width="10" height="18" rx="3" fill="#B08968"/>
+              <rect x="90" y="242" width="56" height="30" rx="10" fill="#A8B99C"/>
+              <rect x="216" y="282" width="70" height="10" rx="3" fill="#B08968"/>
+              <rect x="222" y="292" width="7" height="30" rx="2" fill="#967554"/>
+              <rect x="273" y="292" width="7" height="30" rx="2" fill="#967554"/>
+              <rect x="244" y="268" width="22" height="16" rx="5" fill="#C4A882"/>
+              <rect x="338" y="164" width="7" height="148" rx="3" fill="#B08968"/>
+              <rect x="316" y="152" width="50" height="9" rx="3" fill="#967554"/>
+              <polygon points="321,161 364,210 321,210" fill="#F7E9D8" opacity=".8"/>
+              <polygon points="321,161 364,210 364,161" fill="#EDD9C8" opacity=".8"/>
+              <rect x="30" y="312" width="18" height="22" rx="4" fill="#8E6B4E"/>
+              <ellipse cx="39" cy="312" rx="22" ry="16" fill="#6B8F65"/>
+              <ellipse cx="27" cy="304" rx="14" ry="11" fill="#8BA580"/>
+              <ellipse cx="52" cy="302" rx="12" ry="9" fill="#6B8F65"/>
+            </svg>
+          </div>
+          <div class="about-accent-box"></div>
+          <div class="about-stat-box">
+            <div class="s-num">8+</div>
+            <div class="s-lbl">Tahun pengalaman</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-7 fade-in" style="transition-delay:.18s">
+        <div class="sec-label">Tentang NOMA</div>
+        <h2 class="sec-heading">Mengapa NOMA <em>Istimewa?</em></h2>
+        <div class="sec-rule"></div>
+
+        <div class="about-highlight">
+          "Kami percaya bahwa rumah bukan sekadar tempat tinggal — melainkan cerminan jiwa penghuninya."
+        </div>
+
+        <p class="about-story">NOMA lahir di Jakarta pada 2017 dari satu keyakinan sederhana: setiap orang berhak merasakan keindahan dan kenyamanan di rumahnya sendiri. Kami memulai dari sebuah workshop kecil di Kemang, dengan dua pengrajin dan semangat yang besar.</p>
+        <p class="about-story">Kini, NOMA telah melayani lebih dari 12.000 pelanggan di seluruh Indonesia. Setiap produk dibuat dari material pilihan — kayu akasia lokal, rotan Kalimantan, dan linen organik — yang diproses secara bertanggung jawab demi kelestarian lingkungan.</p>
+        <p class="about-story">Yang membedakan kami? Kami tidak hanya menjual furnitur. Kami menjual pengalaman — mulai dari konsultasi desain interior gratis, pengiriman teraman di kelasnya, hingga garansi penuh 2 tahun.</p>
+
+        <div class="mb-4">
+          <span class="about-pill"><i class="bi bi-tree"></i> Material Lokal &amp; Alami</span>
+          <span class="about-pill"><i class="bi bi-hand-thumbs-up"></i> Pengrajin Terlatih</span>
+          <span class="about-pill"><i class="bi bi-leaf"></i> Ramah Lingkungan</span>
+          <span class="about-pill"><i class="bi bi-stars"></i> Desain Orisinal</span>
+          <span class="about-pill"><i class="bi bi-shield-check"></i> Garansi Resmi</span>
+        </div>
+
+        <a href="#products" class="btn-wood me-2">Lihat Koleksi</a>
+        <a href="#contact" class="btn-outline-wood">Hubungi Kami</a>
+
+        <div class="about-values">
+          <div class="av">
+            <div class="av-icon"><i class="bi bi-gem"></i></div>
+            <div><h6>Kualitas Tanpa Kompromi</h6><p>Material terbaik, dikerjakan dengan standar premium oleh pengrajin berpengalaman.</p></div>
+          </div>
+          <div class="av">
+            <div class="av-icon"><i class="bi bi-heart"></i></div>
+            <div><h6>Dibuat dengan Cinta</h6><p>Setiap lekukan rotan dan potongan kayu dikerjakan dengan penuh perhatian.</p></div>
+          </div>
+          <div class="av">
+            <div class="av-icon"><i class="bi bi-globe-asia-australia"></i></div>
+            <div><h6>Keberlanjutan</h6><p>Kami hanya bermitra dengan pemasok yang menerapkan kehutanan berkelanjutan.</p></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ════════ CATEGORIES ════════ -->
+<section class="cat-section" id="categories">
+  <div class="container">
+    <div class="row mb-4 fade-in">
+      <div class="col-lg-5">
+        <div class="sec-label">Jelajahi</div>
+        <h2 class="sec-heading">Kategori <em>Pilihan</em></h2>
+        <div class="sec-rule"></div>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3 fade-in" style="transition-delay:.05s">
+        <a href="#products" class="cat-card" onclick="filterProducts('Ruang Tamu')">
+          <div class="cat-img" style="background:var(--blush)">🛋️</div>
+          <div class="cat-body"><h4>Ruang Tamu</h4><p>Sofa, kursi &amp; meja kopi</p><span class="cat-cta">Lihat semua <i class="bi bi-arrow-right"></i></span></div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-3 fade-in" style="transition-delay:.1s">
+        <a href="#products" class="cat-card" onclick="filterProducts('Kamar Tidur')">
+          <div class="cat-img" style="background:var(--sage-lt)">🛏️</div>
+          <div class="cat-body"><h4>Kamar Tidur</h4><p>Ranjang, lemari &amp; nakas</p><span class="cat-cta">Lihat semua <i class="bi bi-arrow-right"></i></span></div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-3 fade-in" style="transition-delay:.15s">
+        <a href="#products" class="cat-card" onclick="filterProducts('Dapur')">
+          <div class="cat-img" style="background:var(--cream)">🍽️</div>
+          <div class="cat-body"><h4>Dapur &amp; Makan</h4><p>Meja makan, kursi &amp; aksesori</p><span class="cat-cta">Lihat semua <i class="bi bi-arrow-right"></i></span></div>
+        </a>
+      </div>
+      <div class="col-md-6 col-lg-3 fade-in" style="transition-delay:.2s">
+        <a href="#products" class="cat-card" onclick="filterProducts('Dekorasi')">
+          <div class="cat-img" style="background:var(--blush)">🌿</div>
+          <div class="cat-body"><h4>Dekorasi</h4><p>Pot, bingkai &amp; lilin aroma</p><span class="cat-cta">Lihat semua <i class="bi bi-arrow-right"></i></span></div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ 3. PRODUCT GALLERY ════════ -->
+<section class="products-section" id="products">
+  <div class="container">
+    <div class="row align-items-end mb-4 fade-in">
+      <div class="col-lg-5">
+        <div class="sec-label">Koleksi Unggulan</div>
+        <h2 class="sec-heading">Produk <em>Terpilih</em></h2>
+        <div class="sec-rule"></div>
+      </div>
+      <div class="col-lg-7">
+        <div class="filter-tabs" id="filterTabs">
+          <button class="ftab active" onclick="filterProducts('Semua')">Semua</button>
+          <button class="ftab" onclick="filterProducts('Ruang Tamu')">Ruang Tamu</button>
+          <button class="ftab" onclick="filterProducts('Kamar Tidur')">Kamar Tidur</button>
+          <button class="ftab" onclick="filterProducts('Dapur')">Dapur</button>
+          <button class="ftab" onclick="filterProducts('Dekorasi')">Dekorasi</button>
+        </div>
+      </div>
+    </div>
+    <div class="row g-4" id="productGrid"></div>
+    <div class="text-center mt-5 fade-in">
+      <a href="#" class="btn-outline-wood">Lihat Semua Produk <i class="bi bi-arrow-right ms-1"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- PROMO BANNER -->
+<section class="promo-section">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-7 fade-in">
+        <div class="promo-card promo-main">
+          <div>
+            <span style="font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;opacity:.7">Penawaran Terbatas</span>
+            <h2 class="mt-2">Diskon hingga <em>40%</em><br>Koleksi Musim Ini</h2>
+            <p>Perbarui ruang hidup Anda dengan furnitur premium kayu akasia dan rotan pilihan — kini dengan harga terbaik tahun ini.</p>
+            <a href="#products" class="btn-wood" style="background:var(--white);color:var(--darkwood)">Klaim Diskon Sekarang</a>
+          </div>
+          <div class="promo-circle pc1"></div>
+          <div class="promo-circle pc2"></div>
+        </div>
+      </div>
+      <div class="col-lg-5 fade-in" style="transition-delay:.15s">
+        <div class="promo-card promo-sub d-flex flex-column justify-content-between">
+          <div>
+            <span style="font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--wood)">Program Eksklusif</span>
+            <h3 class="mt-2">Konsultasi<br>Interior Gratis</h3>
+            <p>Pembelian di atas Rp 5.000.000 mendapatkan sesi konsultasi desain ruangan gratis bersama tim interior kami.</p>
+            <a href="#contact" class="btn-wood">Daftar Sekarang</a>
+          </div>
+          <div class="promo-stats">
+            <div><div class="ps-num">12K+</div><div class="ps-lbl">Pelanggan</div></div>
+            <div><div class="ps-num">500+</div><div class="ps-lbl">Produk</div></div>
+            <div><div class="ps-num">8 Th</div><div class="ps-lbl">Pengalaman</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-section">
+  <div class="container">
+    <div class="text-center mb-5 fade-in">
+      <div class="sec-label">Keunggulan Kami</div>
+      <h2 class="sec-heading">Kenyamanan adalah <em>Prioritas</em></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-sm-6 col-lg-3 fade-in" style="transition-delay:.05s">
+        <div class="why-item"><div class="why-icon"><i class="bi bi-tree"></i></div><h5>Material Alami</h5><p>Kayu solid, rotan, dan linen organik dari sumber terpercaya.</p></div>
+      </div>
+      <div class="col-sm-6 col-lg-3 fade-in" style="transition-delay:.1s">
+        <div class="why-item"><div class="why-icon"><i class="bi bi-truck"></i></div><h5>Gratis Ongkir</h5><p>Pengiriman cepat &amp; gratis ke seluruh Indonesia untuk semua pesanan.</p></div>
+      </div>
+      <div class="col-sm-6 col-lg-3 fade-in" style="transition-delay:.15s">
+        <div class="why-item"><div class="why-icon"><i class="bi bi-shield-check"></i></div><h5>Garansi 2 Tahun</h5><p>Garansi resmi 24 bulan penuh tanpa syarat untuk setiap produk.</p></div>
+      </div>
+      <div class="col-sm-6 col-lg-3 fade-in" style="transition-delay:.2s">
+        <div class="why-item"><div class="why-icon"><i class="bi bi-palette"></i></div><h5>Desain Kustom</h5><p>Pesan furniture sesuai ukuran &amp; warna impian ruangan Anda.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ 4. TESTIMONIALS ════════ -->
+<section class="testi-section" id="testimonials">
+  <div class="container">
+    <div class="text-center mb-2 fade-in">
+      <div class="sec-label">Ulasan Pelanggan</div>
+      <h2 class="sec-heading">Mereka Sudah <em>Merasakannya</em></h2>
+      <div class="sec-rule mx-auto"></div>
+    </div>
+
+    <p class="testi-intro-quote fade-in">
+      <span>"</span>Lebih dari 12.000 keluarga Indonesia telah mempercayakan <span>keindahan rumah mereka</span> kepada NOMA.<span>"</span>
+    </p>
+
+    <!-- Featured testimonial -->
+    <div class="row mb-4 fade-in">
+      <div class="col-12">
+        <div class="testi-featured">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <div class="testi-qmark">"</div>
+              <p class="testi-text">Saya sudah mencoba beberapa toko furnitur online, tapi NOMA benar-benar berbeda. Sofa Nordic yang saya beli tiba dalam kondisi sempurna, dikemas dengan sangat hati-hati. Kualitas kayunya luar biasa — terasa kokoh dan hangat. Tiga bulan kemudian, saya kembali lagi dan membeli meja makan. Tim konsultannya sangat sabar membantu saya memilih yang paling cocok. Saya tidak menyesal sama sekali!</p>
+              <div class="testi-rating">★★★★★ &nbsp; 5.0 / 5.0</div>
+              <div class="testi-author">
+                <div class="testi-ava">👩‍💼</div>
+                <div>
+                  <div class="testi-name">Dewi Rahayu Santoso</div>
+                  <div class="testi-meta">Interior Enthusiast · Jakarta Selatan</div>
+                  <div class="testi-v"><i class="bi bi-patch-check-fill"></i> Pelanggan Terverifikasi</div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4 d-none d-lg-flex justify-content-center">
+              <div style="font-size:7rem;opacity:.25">🛋️</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Regular testimonials -->
+    <div class="row g-4">
+      <div class="col-md-4 fade-in" style="transition-delay:.05s">
+        <div class="testi-card">
+          <div class="testi-qmark">"</div>
+          <p class="testi-text">Meja makan kayu akasia-nya luar biasa. Konsultasi desain gratisnya juga sangat membantu. Tim NOMA sangat profesional. Ruang makan kami jadi jauh lebih estetik dan terasa lebih luas dari sebelumnya.</p>
+          <div class="testi-rating">★★★★★</div>
+          <div class="testi-author">
+            <div class="testi-ava">👨</div>
+            <div>
+              <div class="testi-name">Budi Hartono</div>
+              <div class="testi-meta">Arsitek · Surabaya</div>
+              <div class="testi-v"><i class="bi bi-patch-check-fill"></i> Terverifikasi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 fade-in" style="transition-delay:.1s">
+        <div class="testi-card">
+          <div class="testi-qmark">"</div>
+          <p class="testi-text">Kualitasnya jauh melampaui ekspektasi di harganya. Pot terrazzo dan bingkai galeri dari NOMA selalu jadi topik obrolan tamu. Garansi 2 tahunnya juga beneran dipenuhi waktu ada yang retak.</p>
+          <div class="testi-rating">★★★★★</div>
+          <div class="testi-author">
+            <div class="testi-ava">👩‍🦱</div>
+            <div>
+              <div class="testi-name">Citra Maharani</div>
+              <div class="testi-meta">Desainer Grafis · Bandung</div>
+              <div class="testi-v"><i class="bi bi-patch-check-fill"></i> Terverifikasi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 fade-in" style="transition-delay:.15s">
+        <div class="testi-card">
+          <div class="testi-qmark">"</div>
+          <p class="testi-text">Ranjang rotan untuk kamar anak terasa seperti resort Bali! Proses pembelian mudah, pengiriman tepat waktu, dan packaging sangat aman. Farhan dan saya sangat puas. Highly recommended!</p>
+          <div class="testi-rating">★★★★★</div>
+          <div class="testi-author">
+            <div class="testi-ava">👨‍👩‍👧</div>
+            <div>
+              <div class="testi-name">Farhan &amp; Nadia Kusuma</div>
+              <div class="testi-meta">Young Family · Yogyakarta</div>
+              <div class="testi-v"><i class="bi bi-patch-check-fill"></i> Terverifikasi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 fade-in" style="transition-delay:.2s">
+        <div class="testi-card">
+          <div class="testi-qmark">"</div>
+          <p class="testi-text">Pesan custom meja kerja untuk home office, hasilnya persis seperti yang diminta, bahkan lebih bagus. Pengerjaannya rapi sekali. Dalam 3 minggu sudah sampai di Medan dalam kondisi mulus.</p>
+          <div class="testi-rating">★★★★★</div>
+          <div class="testi-author">
+            <div class="testi-ava">👩‍💻</div>
+            <div>
+              <div class="testi-name">Sari Indrawati</div>
+              <div class="testi-meta">Remote Worker · Medan</div>
+              <div class="testi-v"><i class="bi bi-patch-check-fill"></i> Terverifikasi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 fade-in" style="transition-delay:.25s">
+        <div class="testi-card">
+          <div class="testi-qmark">"</div>
+          <p class="testi-text">Kursi santai baca-nya sekarang jadi sudut favorit di rumah! Setiap sore saya selalu duduk di sana sambil ngopi. Materialnya lembut, empuk, dan terasa makin nyaman seiring waktu. Worth every penny!</p>
+          <div class="testi-rating">★★★★★</div>
+          <div class="testi-author">
+            <div class="testi-ava">📚</div>
+            <div>
+              <div class="testi-name">Rizky Aditya Pratama</div>
+              <div class="testi-meta">Penulis · Solo</div>
+              <div class="testi-v"><i class="bi bi-patch-check-fill"></i> Terverifikasi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 fade-in" style="transition-delay:.3s">
+        <div class="testi-card">
+          <div class="testi-qmark">"</div>
+          <p class="testi-text">Pemilik kafe, pesan 10 set meja &amp; kursi untuk interior. Hasilnya luar biasa — tamu selalu memuji suasana kafe kami. NOMA sangat profesional bahkan untuk pemesanan dalam jumlah besar.</p>
+          <div class="testi-rating">★★★★★</div>
+          <div class="testi-author">
+            <div class="testi-ava">☕</div>
+            <div>
+              <div class="testi-name">Maya Lestari</div>
+              <div class="testi-meta">Pemilik Kafe · Bali</div>
+              <div class="testi-v"><i class="bi bi-patch-check-fill"></i> Terverifikasi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rating summary bar -->
+    <div class="row mt-5 fade-in">
+      <div class="col-12">
+        <div style="background:var(--white);border-radius:8px;padding:2rem 2.5rem;display:flex;align-items:center;gap:3rem;flex-wrap:wrap;box-shadow:0 4px 24px rgba(112,80,50,.07)">
+          <div class="text-center">
+            <div style="font-family:'Cormorant Garamond',serif;font-size:4rem;color:var(--darkwood);line-height:1">4.9</div>
+            <div style="color:var(--wood);font-size:1.1rem">★★★★★</div>
+            <div style="font-size:.75rem;color:var(--text-lt);margin-top:.2rem">dari 12.000+ ulasan</div>
+          </div>
+          <div style="flex:1;min-width:200px">
+            <div class="rating-bar-row"><span style="font-size:.78rem;color:var(--text-lt);width:18px">5★</span><div style="flex:1;height:7px;background:var(--cream);border-radius:4px;overflow:hidden"><div style="width:88%;height:100%;background:var(--wood);border-radius:4px"></div></div><span style="font-size:.75rem;color:var(--text-lt)">88%</span></div>
+            <div class="rating-bar-row"><span style="font-size:.78rem;color:var(--text-lt);width:18px">4★</span><div style="flex:1;height:7px;background:var(--cream);border-radius:4px;overflow:hidden"><div style="width:9%;height:100%;background:var(--sand);border-radius:4px"></div></div><span style="font-size:.75rem;color:var(--text-lt)">9%</span></div>
+            <div class="rating-bar-row"><span style="font-size:.78rem;color:var(--text-lt);width:18px">3★</span><div style="flex:1;height:7px;background:var(--cream);border-radius:4px;overflow:hidden"><div style="width:3%;height:100%;background:var(--blush);border-radius:4px"></div></div><span style="font-size:.75rem;color:var(--text-lt)">3%</span></div>
+          </div>
+          <div style="display:flex;gap:2rem;flex-wrap:wrap">
+            <div class="text-center"><div style="font-family:'Cormorant Garamond',serif;font-size:1.8rem;color:var(--darkwood)">99%</div><div style="font-size:.73rem;color:var(--text-lt)">Rekomen ke teman</div></div>
+            <div class="text-center"><div style="font-family:'Cormorant Garamond',serif;font-size:1.8rem;color:var(--darkwood)">97%</div><div style="font-size:.73rem;color:var(--text-lt)">Puas kualitas</div></div>
+            <div class="text-center"><div style="font-family:'Cormorant Garamond',serif;font-size:1.8rem;color:var(--darkwood)">100%</div><div style="font-size:.73rem;color:var(--text-lt)">Kirim tepat waktu</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="nl-section">
+  <div class="container">
+    <div class="row align-items-center gy-4 fade-in">
+      <div class="col-lg-5">
+        <div class="sec-label" style="color:var(--blush)">Newsletter</div>
+        <h2>Inspirasi Rumah <em>Langsung ke Inbox</em></h2>
+        <p class="mt-2">Tips dekorasi, koleksi terbaru, dan penawaran eksklusif khusus subscriber.</p>
+      </div>
+      <div class="col-lg-7">
+        <div class="nl-form">
+          <input type="email" class="nl-input" id="nlEmail" placeholder="Masukkan email Anda..."/>
+          <button class="nl-btn" onclick="subscribeNL()">Langganan <i class="bi bi-arrow-right"></i></button>
+        </div>
+        <p style="font-size:.73rem;opacity:.45;margin-top:.5rem">Privasi Anda terjaga. Berhenti langganan kapan saja.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ 5. FOOTER — Kontak, Alamat, Media Sosial ════════ -->
+<footer id="contact">
+  <div class="container">
+    <div class="row gy-5">
+
+      <!-- Brand + Social -->
+      <div class="col-lg-4">
+        <div class="f-brand">NOMA</div>
+        <div class="f-brand-sub">Furniture &amp; Home Decor</div>
+        <p class="f-desc">Menciptakan ruang hidup yang hangat, nyaman, dan bermakna untuk setiap keluarga Indonesia — sejak 2017.</p>
+
+        <!-- Social Media Links -->
+        <div class="f-social">
+          <a href="https://instagram.com/noma.id" target="_blank" class="s-link" title="Instagram @noma.id"><i class="bi bi-instagram"></i></a>
+          <a href="https://facebook.com/nomafurniture" target="_blank" class="s-link" title="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://tiktok.com/@noma.id" target="_blank" class="s-link" title="TikTok @noma.id"><i class="bi bi-tiktok"></i></a>
+          <a href="https://youtube.com/@nomahomedecor" target="_blank" class="s-link" title="YouTube"><i class="bi bi-youtube"></i></a>
+          <a href="https://pinterest.com/nomahomedecor" target="_blank" class="s-link" title="Pinterest"><i class="bi bi-pinterest"></i></a>
+        </div>
+        <div style="margin-top:.6rem;font-size:.73rem;opacity:.45;letter-spacing:.04em">
+          Instagram: @noma.id &nbsp;·&nbsp; TikTok: @noma.id
+        </div>
+
+        <!-- WhatsApp quick button -->
+        <a href="https://wa.me/6281234567890" target="_blank"
+           style="display:inline-flex;align-items:center;gap:.5rem;background:#25D366;color:#fff;text-decoration:none;padding:.55rem 1.1rem;border-radius:4px;font-size:.78rem;margin-top:1rem;letter-spacing:.05em;font-weight:500;transition:opacity .2s"
+           onmouseover="this.style.opacity='.85'" onmouseout="this.style.opacity='1'">
+          <i class="bi bi-whatsapp"></i> Chat WhatsApp
+        </a>
+      </div>
+
+      <!-- Product links -->
+      <div class="col-6 col-lg-2">
+        <h6>Produk</h6>
+        <a href="#" class="f-link">Ruang Tamu</a>
+        <a href="#" class="f-link">Kamar Tidur</a>
+        <a href="#" class="f-link">Dapur &amp; Makan</a>
+        <a href="#" class="f-link">Dekorasi</a>
+        <a href="#" class="f-link">Koleksi Sale</a>
+        <a href="#" class="f-link">New Arrivals</a>
+      </div>
+
+      <!-- Company links -->
+      <div class="col-6 col-lg-2">
+        <h6>Perusahaan</h6>
+        <a href="#about-brand" class="f-link">Tentang Kami</a>
+        <a href="#" class="f-link">Karir</a>
+        <a href="#" class="f-link">Blog Inspirasi</a>
+        <a href="#" class="f-link">Press &amp; Media</a>
+        <a href="#" class="f-link">Mitra &amp; Reseller</a>
+        <a href="#" class="f-link">FAQ</a>
+      </div>
+
+      <!-- Contact detail -->
+      <div class="col-lg-4" id="contact-detail">
+        <h6>Kontak &amp; Lokasi</h6>
+
+        <div class="f-contact-item">
+          <i class="bi bi-geo-alt-fill"></i>
+          <div>
+            <div style="font-weight:500;opacity:1;color:var(--white)">Showroom Utama</div>
+            <div>Jl. Kemang Raya No. 28, Kemang</div>
+            <div>Jakarta Selatan 12730</div>
+          </div>
+        </div>
+
+        <div class="f-contact-item">
+          <i class="bi bi-telephone-fill"></i>
+          <div>
+            <a href="tel:+622155559000">(021) 5555-9000</a>
+            <div style="font-size:.74rem;opacity:.5">Senin – Sabtu · 09.00 – 18.00 WIB</div>
+          </div>
+        </div>
+
+        <div class="f-contact-item">
+          <i class="bi bi-whatsapp"></i>
+          <div>
+            <a href="https://wa.me/6281234567890" target="_blank">+62 812-3456-7890</a>
+            <div style="font-size:.74rem;opacity:.5">Chat &amp; Konsultasi Online</div>
+          </div>
+        </div>
+
+        <div class="f-contact-item">
+          <i class="bi bi-envelope-fill"></i>
+          <div>
+            <a href="mailto:halo@noma.id">halo@noma.id</a>
+            <div style="font-size:.74rem;opacity:.5">Respon dalam 1×24 jam kerja</div>
+          </div>
+        </div>
+
+        <div class="f-contact-item">
+          <i class="bi bi-shop"></i>
+          <div>
+            <div>Showroom lainnya:</div>
+            <div style="opacity:.5;font-size:.8rem">Surabaya · Bandung · Bali · Yogyakarta</div>
+          </div>
+        </div>
+
+        <a href="https://maps.google.com/?q=Kemang+Jakarta+Selatan" target="_blank" class="f-map">
+          <i class="bi bi-map me-2"></i> Buka di Google Maps
+        </a>
+      </div>
+    </div>
+
+    <div class="f-bottom">
+      <span>© 2025 NOMA Furniture &amp; Home Decor. Seluruh hak cipta dilindungi undang-undang.</span>
+      <span>
+        <a href="#" style="color:var(--blush);opacity:.45;text-decoration:none;margin-right:1rem" onmouseover="this.style.opacity='.8'" onmouseout="this.style.opacity='.45'">Kebijakan Privasi</a>
+        <a href="#" style="color:var(--blush);opacity:.45;text-decoration:none" onmouseover="this.style.opacity='.8'" onmouseout="this.style.opacity='.45'">Syarat &amp; Ketentuan</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<!-- CART -->
+<div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-hd">
+    <h5>Keranjang Belanja</h5>
+    <button class="c-close" onclick="closeCart()"><i class="bi bi-x-lg"></i></button>
+  </div>
+  <div class="cart-body" id="cartItems"></div>
+  <div class="cart-ft" id="cartFooter" style="display:none">
+    <div class="cart-total-row"><span>Total</span><span id="cartTotalPrice">Rp 0</span></div>
+    <button class="btn-wood mb-2" style="width:100%;text-align:center;border-radius:3px;display:block">Checkout Sekarang</button>
+    <button class="btn-outline-wood" style="width:100%;text-align:center;border-radius:3px;display:block" onclick="closeCart()">Lanjut Belanja</button>
+  </div>
+</div>
+
+<!-- Toast -->
+<div id="toast" style="position:fixed;bottom:2rem;left:50%;transform:translateX(-50%) translateY(100px);background:var(--darkwood);color:var(--white);padding:.7rem 1.7rem;border-radius:4px;font-size:.83rem;z-index:3000;opacity:0;transition:all .3s;pointer-events:none;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.2)"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
